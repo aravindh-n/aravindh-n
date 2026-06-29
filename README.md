@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Aravindh 👋
 
-<!--
-**aravindh-n/aravindh-n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧪 QA Automation Engineer (Transitioning from Manual QA)
 
-Here are some ideas to get you started:
+Senior QA Engineer with 4+ years of experience in telecom OSS/BSS systems, currently building hands-on automation skills in Python + Playwright + Pytest.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+- **Automation:** Playwright (Python), Pytest
+- **API Testing:** Postman, REST APIs
+- **Databases:** MySQL, PostgreSQL, Oracle SQL
+- **Tools:** Git, GitHub, VS Code, Jira, Jenkins
+
+### 📌 Domain Experience
+Telecom OSS/BSS — CRM, Billing, Order Management, Provisioning, Network Activation
+
+### 🌱 Currently Learning
+- Playwright + Pytest (UI Automation)
+- Page Object Model (POM)
+- API Automation with Python
+
+### 📫 Connect with me
+[LinkedIn](https://linkedin.com/in/aravindhck)
+
+---
+*Open to QA Automation / SDET roles — Chennai or Remote*
